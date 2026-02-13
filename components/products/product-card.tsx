@@ -45,16 +45,16 @@ export function ProductCard({ product }: ProductCardProps) {
         </CardContent>
       </Link>
       <CardFooter className="flex flex-col lg:flex-row items-start justify-between p-2 lg:p-4 pt-0">
-        <p className="text-sm lg:text-lg font-semibold text-primary">
+        {/* <p className="text-sm lg:text-lg font-semibold text-primary">
           ₦{product.price.toLocaleString()}
-        </p>
+        </p> */}
         <Button
           asChild
           variant="secondary"
           size="sm"
-          className="text-sm lg:text-lg px-3 lg-px-6 py-1 mt-1"
+          className="text-sm lg:text-lg px-3 lg-px-6 py-1 mt-1 bg-red-200 hover:bg-red-300 focus-visible:bg-red-400"
         >
-          <Link href={`/products/${product.slug}`}>View Details</Link>
+          <Link href={`/products/${product.slug}`}>Place order</Link>
         </Button>
       </CardFooter>
     </Card>

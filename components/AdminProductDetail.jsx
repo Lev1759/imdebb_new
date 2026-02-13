@@ -54,7 +54,7 @@ const AdminProductDetail = ({ product }) => {
         </div>
         <Separator />
         {/* Pricing Details */}
-        <div>
+        {/* <div>
           <h3 className="text-lg font-semibold mb-2">Pricing</h3>
           <div className="flex items-baseline gap-2">
             <p className="text-2xl font-bold">N{product?.price.toLocaleString()}</p>
@@ -64,7 +64,7 @@ const AdminProductDetail = ({ product }) => {
               </span>
             )}
           </div>
-        </div>
+        </div> */}
         <Separator />
         {/* Description */}
         <div>

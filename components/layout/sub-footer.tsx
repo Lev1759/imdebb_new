@@ -12,7 +12,7 @@ import {
 const WhatsAppChatButton = () => {
   return (
     <a
-      href="https://wa.me/2347047715456"
+      href="https://wa.me/+2348029017001"
       target="_blank"
       rel="noopener noreferrer"
       className="fixed bottom-8 right-2 lg:right-6 z-50"
@@ -37,19 +37,20 @@ const categories = [
 
 export function SubFooter() {
   return (
-    <div className="bg-primary text-primary-foreground">
+    <div className="bg-slate-900 text-slate-300">
       <div className="container mx-auto grid grid-cols-1 gap-8 px-4 py-12 sm:grid-cols-2 lg:grid-cols-3 md:px-6">
         {/* Company Info & Socials */}
         <div className="space-y-4">
           <h3 className="font-headline text-xl font-bold">Immdebb</h3>
           <p className="text-sm text-primary-foreground/80">
-            Corporate branding, printing, souvenirs, and utilities you can trust.
+            Corporate branding, printing, souvenirs, and utilities you can
+            trust.
           </p>
           <div className="space-y-2 text-sm">
             <div className="flex items-center gap-2">
               <MapPin className="h-4 w-4" />
               <span>
-                Area 3, Garki, Abuja,
+                GF 011, AICL Neighborhood Centre, Area 3 Garki, FCT Abuja,
                 Nigeria
               </span>
             </div>
@@ -59,11 +60,13 @@ export function SubFooter() {
             </div>
             <div className="flex items-center gap-2">
               <MessageCircle className="h-4 w-4" />
-              <a href="https://wa.me/+2348029017001">Chat with us on WhatsApp</a>
+              <a href="https://wa.me/+2348029017001">
+                Chat with us on WhatsApp
+              </a>
             </div>
             <div className="flex items-center gap-2">
               <Mail className="h-4 w-4" />
-              <a href="mailto:info@Immdebb.com">info@Immdebb.com</a>
+              <a href="mailto:info@immdebb.com">info@immdebb.com</a>
             </div>
           </div>
           <div className="flex items-center gap-4 pt-2">
@@ -126,14 +129,6 @@ export function SubFooter() {
             </li>
             <li>
               <Link
-                href="/legal/return-policy"
-                className="text-primary-foreground/80 hover:text-secondary hover:underline"
-              >
-                Return Policy
-              </Link>
-            </li>
-            <li>
-              <Link
                 href="/about-us"
                 className="text-primary-foreground/80 hover:text-secondary hover:underline"
               >
@@ -152,6 +147,10 @@ export function SubFooter() {
         </div>
       </div>
       <WhatsAppChatButton />
+      <div className="border-t border-white/10 py-4 text-center text-sm">
+        © {new Date().getFullYear()} Immdebb Nigeria Limited. All rights
+        reserved.
+      </div>
     </div>
   );
 }

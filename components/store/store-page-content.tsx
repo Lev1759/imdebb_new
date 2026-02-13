@@ -98,6 +98,7 @@ export function StorePageContent() {
                 key={category}
                 variant={selectedCategory === category ? 'default' : 'outline'}
                 onClick={() => setSelectedCategory(category)}
+                className='focus:bg-red-700'
             >
                 {category}
             </Button>

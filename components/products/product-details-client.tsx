@@ -27,7 +27,7 @@ export function ProductDetailsClient({ product }: ProductDetailsClientProps) {
             <h1 className="font-headline text-3xl font-bold tracking-tight sm:text-4xl">
               {product.name}
             </h1>
-            <p className="text-3xl font-bold text-primary">₦{product.price.toLocaleString()}</p>
+            {/* <p className="text-3xl font-bold text-primary">₦{product.price.toLocaleString()}</p> */}
             <div className="ProseMirror whitespace-pre-line max-w-none text-muted-foreground text-sm">
                         {product?.description && typeof product.description === "string"
                           ? parser(product.description)

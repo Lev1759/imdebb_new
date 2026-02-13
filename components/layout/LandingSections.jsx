@@ -21,7 +21,6 @@ export default function HomePage() {
       <WhyChooseUs />
       <ClientsSection />
       <CTASection />
-      <Footer />
     </main>
   );
 }
@@ -48,7 +47,7 @@ function HeroSection() {
         >
           Immdebb Limited delivers world‑class branding, printing, souvenirs,
           and corporate utilities tailored for enterprises and non-government
-          institutions.Strategic Advertising, General printing, Promotional
+          institutions. Strategic Advertising, General printing, Promotional
           items, Branding, Newspaper Advert, Signage and Experiential marketing.
         </motion.p>
 
@@ -219,42 +218,6 @@ function CTASection() {
   );
 }
 
-/* ---------------- FOOTER ---------------- */
-function Footer() {
-  return (
-    <footer className="bg-slate-900 text-slate-300">
-      <div className="mx-auto max-w-7xl px-6 py-12 grid gap-8 md:grid-cols-3">
-        <div>
-          <h3 className="text-xl font-semibold text-white">Immdebb Limited</h3>
-          <p className="mt-3 text-sm">
-            Corporate branding, printing, souvenirs, and utilities you can
-            trust.
-          </p>
-        </div>
-        <div>
-          <h4 className="font-semibold text-white">Quick Links</h4>
-          <ul className="mt-3 space-y-2 text-sm">
-            <li>About</li>
-            <li>Services</li>
-            <li>Contact</li>
-          </ul>
-        </div>
-        <div className="grid">
-          <h4 className="font-semibold text-white">Contact</h4>
-          <a href="mailto: info@Immdebb.com" className="mt-3 text-sm">
-            info@Immdebb.com
-          </a>
-          <a href="tel:+2348029017001" className="text-sm">
-            +2348029017001
-          </a>
-        </div>
-      </div>
-      <div className="border-t border-white/10 py-4 text-center text-sm">
-        © {new Date().getFullYear()} Immdebb Limited. All rights reserved.
-      </div>
-    </footer>
-  );
-}
 
 /* ---------------- UTIL ---------------- */
 function Section({ children, className = "" }) {

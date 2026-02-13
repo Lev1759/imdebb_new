@@ -315,10 +315,10 @@ export default function DashboardPage() {
               <TableBody>
                 {orders.map((order) => (
                   <TableRow key={order?._id}>
-                    <TableCell className="font-medium">#{parseInt(order._id.replace(/\D/g, "").slice(6, 14))}</TableCell>
-                    <TableCell>{order.customer.fullName}</TableCell>
+                    <TableCell className="font-medium">#{parseInt(order?._id.replace(/\D/g, "").slice(6, 14))}</TableCell>
+                    <TableCell>{order?.customer.fullName}</TableCell>
                     <TableCell>
-                       {new Date(order.createdAt).toLocaleDateString()}
+                       {new Date(order?.createdAt).toLocaleDateString()}
                     </TableCell>
                     <TableCell className="text-right">₦{order?.totalPrice.toLocaleString()}</TableCell>
                   </TableRow>
@@ -347,14 +347,13 @@ export default function DashboardPage() {
               </TableHeader>
               <TableBody>
                 {products.slice(0, 6).map((item) => (
-                  <TableRow key={item.slug}>
-                    <TableCell>{item.name}</TableCell>
+                  <TableRow key={item?.slug}>
+                    <TableCell>{item?.name}</TableCell>
                     <TableCell>
                       <Badge variant="destructive" className="bg-red-500/20 text-red-700">
-                        {item.stock}
+                        {item?.stock}
                       </Badge>
                     </TableCell>
-                    <TableCell className="text-right">₦{item.price.toLocaleString()}</TableCell>
                   </TableRow>
                 ))}
               </TableBody>

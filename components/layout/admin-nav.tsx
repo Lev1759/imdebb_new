@@ -53,7 +53,7 @@ export function AdminNav() {
       <SidebarHeader>
         <Link href="/" className="flex items-center gap-2">
           <span className="font-headline text-2xl font-bold text-white">
-            Babakay
+            IMMDEBB
           </span>
         </Link>
       </SidebarHeader>

@@ -127,7 +127,7 @@ export default function ProductsPage() {
                 </TableHead>
                 <TableHead>Name</TableHead>
                 <TableHead>Category</TableHead>
-                <TableHead className="hidden md:table-cell">Price</TableHead>
+                {/* <TableHead className="hidden md:table-cell">Price</TableHead> */}
                 <TableHead>
                   <span className="">Actions</span>
                 </TableHead>
@@ -150,9 +150,9 @@ export default function ProductsPage() {
                   <TableCell>
                     <Badge variant="outline">{product.category}</Badge>
                   </TableCell>
-                  <TableCell className="hidden md:table-cell">
+                  {/* <TableCell className="hidden md:table-cell">
                     ₦{product.price?.toLocaleString() || "0"}
-                  </TableCell>
+                  </TableCell> */}
                   <TableCell>
                     <DropdownMenu>
                       <DropdownMenuTrigger asChild>

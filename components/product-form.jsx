@@ -27,15 +27,15 @@ import { useRouter } from "next/navigation";
 import TiptapEditor from "./TiptapEditor";
 
 const categories = [
-  "Laptops",
-  "Desktops",
-  "Mac",
-  "Tablet",
-  "Mobile Phones",
-  "Accessories",
+  "T-shirts",
+  "Face Cap",
+  "Mugs",
+  "Cups",
+  "Bags",
+  "Planner",
   "Adapters",
-  "Printer",
-  "Router",
+  "Souvenirs",
+  "Accessories",
   ,
 ];
 

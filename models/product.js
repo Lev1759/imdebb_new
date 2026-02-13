@@ -7,15 +7,15 @@ const productSchema = new Schema(
       type: String,
       required: true,
       enum: [
-        "Laptops",
-        "Desktops",
-        "Mac",
-        "Tablet",
-        "Mobile Phones",
-        "Accessories",
+        "T-shirts",
+        "Face Cap",
+        "Mugs",
+        "Cups",
+        "Bags",
+        "Planner",
         "Adapters",
-        "Printer",
-        "Routers",
+        "Souvenirs",
+        "Accessories",
       ],
     },
     subCategory: {
@@ -35,10 +35,7 @@ const productSchema = new Schema(
       type: [String],
       required: false,
     },
-    price: {
-      type: Number,
-      required: true,
-    },
+    
     promo: {
       type: Number,
       required: false,

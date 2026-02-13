@@ -8,12 +8,11 @@ import { Button } from "@/components/ui/button";
 import Link from "next/link";
 import { Header } from "@/components/layout/header";
 import { SubFooter } from "@/components/layout/sub-footer";
-import { Footer } from "@/components/layout/footer";
 
 const navItems = [
   { href: "/account/profile", icon: CircleUser, label: "Profile" },
   { href: "/account/orders", icon: ShoppingCart, label: "Orders" },
-  { href: "/account/shipping", icon: Ship, label: "Shipping" },
+  // { href: "/account/shipping", icon: Ship, label: "Shipping" },
 ];
 
 export default function AccountLayout({
@@ -61,7 +60,6 @@ export default function AccountLayout({
         </div>
       </div>
       <SubFooter />
-      <Footer />
     </>
   );
 }
