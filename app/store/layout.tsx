@@ -1,4 +1,4 @@
-// import { Footer } from "@/components/layout/footer";
+
 import { Header } from "@/components/layout/header";
 import { SubFooter } from "@/components/layout/sub-footer";
 
@@ -12,7 +12,6 @@ export default function StoreLayout({
       <Header />
       {children}
       <SubFooter />
-      {/* <Footer /> */}
     </div>
   );
 }
